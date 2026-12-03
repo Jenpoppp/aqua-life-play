@@ -1,6 +1,6 @@
 # Cozy character art preview
 
-This is a working, opt-in character pass on the V2.84 public build, not the completed whole-game visual overhaul. The production view stays unchanged unless `?cozy=1` is supplied. `?vtest=1&cozytest=1` opens the in-memory contact review scene; existing vtest mode disables saving.
+This is a working, opt-in character pass rebased onto the V2.85 public build, not the completed whole-game visual overhaul. V2.85's close-up camera, contact shadows and independent `hd01` preview are retained. The production view stays unchanged unless `?cozy=1` is supplied. `?vtest=1&cozytest=1` opens the in-memory contact review scene; existing vtest mode disables saving.
 
 ## Included
 

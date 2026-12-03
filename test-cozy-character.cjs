@@ -23,5 +23,7 @@ assert.ok(Math.abs((left.x+right.x)/2-(10+(20+30)*2))<1e-9,'mirror uses sprite c
 assert.ok(context.front151(0).every(Number.isFinite),'tank approach yields world coordinates');
 selected='r02';assert.equal(context.front151(0)[0],'original','other resident paths unchanged');
 for(const file of Object.values(api.art.sheets))assert.ok(fs.existsSync(file),file);
-fs.writeFileSync('art/cozy-v1/manifest.json',JSON.stringify({version:1,projection:'isometric 2:1',resident:'r01',...api.art},null,2)+'\n');
+const manifest={version:1,projection:'isometric 2:1',resident:'r01',...api.art};
+if(process.argv.includes('--write-manifest'))fs.writeFileSync('art/cozy-v1/manifest.json',JSON.stringify(manifest,null,2)+'\n');
+else assert.deepEqual(JSON.parse(fs.readFileSync('art/cozy-v1/manifest.json','utf8')),JSON.parse(JSON.stringify(manifest)),'manifest matches runtime contacts');
 console.log('PASS: clip start/work/end, frame bounds, mirrored seat contact, valid tank approach, fallback and asset files');
