@@ -19,7 +19,7 @@ Load `cozy-character.js` after the game's classic script. It installs only when 
 
 ## Validation completed
 
-In-app browser: walking to sage armchair, seated settle, drinking, mirrored chair and mug, and side approach to the main aquarium; no console errors in these checks. Automated checks: valid frame indices for all clip time samples; start/work/recovery boundaries; mirrored seat contact; numeric approach point; other-character fallback; referenced atlas files. Existing 8 furniture-clearance tests also pass.
+In-app browser: walking to sage armchair, seated settle, drinking, mirrored chair and mug, and side approach to the main aquarium; no console errors in these checks. After rebasing on V2.85, the normal game click-to-seat path also passed at 844 × 390 (landscape phone) with the close-up view. `review-mobile.jpg` records that result; `review-seat.jpg` records the initial desktop test. Automated checks: valid frame indices for all clip time samples; start/work/recovery boundaries; mirrored seat contact; numeric approach point; other-character fallback; referenced atlas files and runtime/manifest agreement. Existing 8 furniture-clearance tests also pass.
 
 ## Still required before a full release
 
