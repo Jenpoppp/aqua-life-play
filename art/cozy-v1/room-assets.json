@@ -1,0 +1,509 @@
+{
+  "note": "Lossless exports of existing embedded variants. Source occurrence is not a claim of active runtime selection; R2SPR determines that. Character art is new; room art is retained.",
+  "assets": [
+    {
+      "id": "floor",
+      "layer": "floor",
+      "path": "art/cozy-v1/room/floor/floor-4591cff9ab89.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 965820,
+      "bytes": 94
+    },
+    {
+      "id": "wallL",
+      "layer": "walls",
+      "path": "art/cozy-v1/room/walls/wallL-b7eb7615909f.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 965980,
+      "bytes": 150
+    },
+    {
+      "id": "wallC",
+      "layer": "walls",
+      "path": "art/cozy-v1/room/walls/wallC-a70b3cc952f4.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 966212,
+      "bytes": 168
+    },
+    {
+      "id": "wallR",
+      "layer": "walls",
+      "path": "art/cozy-v1/room/walls/wallR-07cc24b2d77e.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 966468,
+      "bytes": 168
+    },
+    {
+      "id": "sofa",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sofa-282befda736c.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 957862,
+      "bytes": 218
+    },
+    {
+      "id": "sofa",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sofa-0a01d5573060.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1754757,
+      "bytes": 2932
+    },
+    {
+      "id": "sofa_cream",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sofa_cream-696cb28d0d18.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1445985,
+      "bytes": 892
+    },
+    {
+      "id": "sofa_cream",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sofa_cream-1e0d00bc28f8.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1513588,
+      "bytes": 4716
+    },
+    {
+      "id": "armchair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/armchair-5f210fc52ec4.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 958185,
+      "bytes": 270
+    },
+    {
+      "id": "armchair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/armchair-d1ac9b8845b8.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1758700,
+      "bytes": 3442
+    },
+    {
+      "id": "armchair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/armchair-c44ebf5b23e0.webp",
+      "sourceOccurrence": 2,
+      "sourceOffset": 2263868,
+      "bytes": 3160
+    },
+    {
+      "id": "armchair_sage",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/armchair_sage-be2078531a7a.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1447214,
+      "bytes": 620
+    },
+    {
+      "id": "armchair_sage",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/armchair_sage-31e791dc131b.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1519913,
+      "bytes": 3168
+    },
+    {
+      "id": "dining_chair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/dining_chair-742bbcf66353.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 956876,
+      "bytes": 170
+    },
+    {
+      "id": "dining_chair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/dining_chair-eaf5388f2735.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1743339,
+      "bytes": 2270
+    },
+    {
+      "id": "office_chair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/office_chair-ccaa2cd5cc3b.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 956589,
+      "bytes": 186
+    },
+    {
+      "id": "office_chair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/office_chair-f54a7f0e5c3c.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1740956,
+      "bytes": 1756
+    },
+    {
+      "id": "office_chair",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/office_chair-593443ebc5c1.webp",
+      "sourceOccurrence": 2,
+      "sourceOffset": 2281508,
+      "bytes": 8146
+    },
+    {
+      "id": "stool",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/stool-43e0a28ce498.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 957143,
+      "bytes": 146
+    },
+    {
+      "id": "stool",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/stool-7255a92515ce.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1746406,
+      "bytes": 1424
+    },
+    {
+      "id": "table",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/table-3e5cfab1b367.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 957371,
+      "bytes": 164
+    },
+    {
+      "id": "table",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/table-2725a7fc0e70.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1748338,
+      "bytes": 2366
+    },
+    {
+      "id": "dining_round",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/dining_round-c85aaa964f21.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1471256,
+      "bytes": 1054
+    },
+    {
+      "id": "dining_round",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/dining_round-d5914d6d9031.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1625489,
+      "bytes": 6464
+    },
+    {
+      "id": "coffee_table",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/coffee_table-e53b92b5b669.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 593260,
+      "bytes": 808
+    },
+    {
+      "id": "coffee_table",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/coffee_table-8e420875293c.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 957623,
+      "bytes": 148
+    },
+    {
+      "id": "coffee_table",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/coffee_table-787923da8699.webp",
+      "sourceOccurrence": 2,
+      "sourceOffset": 1751526,
+      "bytes": 2392
+    },
+    {
+      "id": "bed",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bed-b09c68c4c10f.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 962289,
+      "bytes": 464
+    },
+    {
+      "id": "bed_quilt",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bed_quilt-15e11c8a2dfb.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1449093,
+      "bytes": 1308
+    },
+    {
+      "id": "bed_quilt",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bed_quilt-74d4d8e2053e.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1529744,
+      "bytes": 7612
+    },
+    {
+      "id": "daybed",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/daybed-2ff781978b74.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 4745909,
+      "bytes": 7774
+    },
+    {
+      "id": "nightstand",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/nightstand-51d3133c5b9c.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1450873,
+      "bytes": 520
+    },
+    {
+      "id": "nightstand",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/nightstand-98f2fb3ba36b.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1539932,
+      "bytes": 2540
+    },
+    {
+      "id": "wardrobe",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/wardrobe-fcad77ae1270.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 952664,
+      "bytes": 226
+    },
+    {
+      "id": "bookcase",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bookcase-008b62a9c83b.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 953003,
+      "bytes": 596
+    },
+    {
+      "id": "bookcase",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bookcase-033e01778f42.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1707556,
+      "bytes": 7366
+    },
+    {
+      "id": "bookshelf_plant",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bookshelf_plant-0d5369ec8f8a.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1451606,
+      "bytes": 1130
+    },
+    {
+      "id": "bookshelf_plant",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bookshelf_plant-365308d1335a.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1543357,
+      "bytes": 7082
+    },
+    {
+      "id": "kitchen_corner",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/kitchen_corner-bbcd0adae4e4.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 958943,
+      "bytes": 282
+    },
+    {
+      "id": "counter",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/counter-5d108566d8cd.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 959360,
+      "bytes": 218
+    },
+    {
+      "id": "counter",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/counter-171adbd6636c.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1773933,
+      "bytes": 3604
+    },
+    {
+      "id": "stove",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/stove-d5e59b939bf6.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 959686,
+      "bytes": 316
+    },
+    {
+      "id": "stove",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/stove-7bfb7afa8a5a.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1783318,
+      "bytes": 7540
+    },
+    {
+      "id": "sink",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sink-cd86e0cdc41c.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 960469,
+      "bytes": 286
+    },
+    {
+      "id": "sink",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/sink-1ca3f0902107.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1793406,
+      "bytes": 3924
+    },
+    {
+      "id": "fridge",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/fridge-4386281ec560.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 960884,
+      "bytes": 220
+    },
+    {
+      "id": "fridge",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/fridge-0666f6e9a34c.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1798669,
+      "bytes": 5766
+    },
+    {
+      "id": "toilet",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/toilet-24cd94c6b68f.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 961213,
+      "bytes": 204
+    },
+    {
+      "id": "toilet",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/toilet-73e60aecdba4.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1806390,
+      "bytes": 2622
+    },
+    {
+      "id": "bathtub",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bathtub-7582de34849f.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 961518,
+      "bytes": 250
+    },
+    {
+      "id": "bathtub",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/bathtub-4509e3d81977.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1809919,
+      "bytes": 4260
+    },
+    {
+      "id": "washer",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/washer-9705370b7ec2.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 961888,
+      "bytes": 274
+    },
+    {
+      "id": "washer",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/washer-8966ab269888.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1815633,
+      "bytes": 4944
+    },
+    {
+      "id": "monstera",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/monstera-72bbfe2ce45d.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1455072,
+      "bytes": 712
+    },
+    {
+      "id": "monstera",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/monstera-5a52e98e7719.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1552881,
+      "bytes": 4178
+    },
+    {
+      "id": "plant_big",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/plant_big-832d4bbf06f6.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 980066,
+      "bytes": 262
+    },
+    {
+      "id": "plant_big",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/plant_big-69519ce21443.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1849301,
+      "bytes": 2438
+    },
+    {
+      "id": "aquarium",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/aquarium-bf934a6dde54.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1841190,
+      "bytes": 5972
+    },
+    {
+      "id": "floor_lamp",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/floor_lamp-d776789f42fa.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 980812,
+      "bytes": 174
+    },
+    {
+      "id": "floor_lamp",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/floor_lamp-2a2fd77e0429.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1839753,
+      "bytes": 1050
+    },
+    {
+      "id": "floor_lamp",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/floor_lamp-665de8adecf5.webp",
+      "sourceOccurrence": 2,
+      "sourceOffset": 2279347,
+      "bytes": 1592
+    },
+    {
+      "id": "lamp_brass",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/lamp_brass-48d9dd6a660f.webp",
+      "sourceOccurrence": 0,
+      "sourceOffset": 1457265,
+      "bytes": 388
+    },
+    {
+      "id": "lamp_brass",
+      "layer": "furniture",
+      "path": "art/cozy-v1/room/furniture/lamp_brass-19139389d53e.webp",
+      "sourceOccurrence": 1,
+      "sourceOffset": 1565898,
+      "bytes": 1562
+    }
+  ]
+}
