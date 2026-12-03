@@ -20,9 +20,9 @@
       jp_zabuton: {hip:[.50,.36]}, daybed: {hip:[.39,.59]}
     },
     interactions: {
-      aquarium:{hand:[.27,.18]}, planted_tank:{hand:[.27,.18]}, show_tank:{hand:[.27,.18]},
-      stove:{hand:[.50,.29]}, counter:{hand:[.50,.27]}, sink:{hand:[.50,.29]},
-      monstera:{hand:[.50,.59]}, plant_big:{hand:[.50,.60]}, bookshelf_plant:{hand:[.50,.44]}
+      aquarium:{hand:[.27,.18],tip:[145,88]}, planted_tank:{hand:[.27,.18],tip:[145,88]}, show_tank:{hand:[.27,.18],tip:[145,88]},
+      stove:{hand:[.30,.29],tip:[151,118]}, counter:{hand:[.30,.27],tip:[151,118]}, sink:{hand:[.30,.29],tip:[151,118]},
+      monstera:{hand:[.43,.54],tip:[153,128]}, plant_big:{hand:[.43,.55],tip:[153,128]}, bookshelf_plant:{hand:[.50,.44]}
     },
     // Each action contains a real anticipation, work and recovery drawing.
     clips: {
@@ -63,11 +63,11 @@
   // The foot stays on the floor; never move the drawing upward to fake contact.
   front151=function(index){
     const item=R2LAY[index], contact=item && ART.interactions[item[0]];
-    if(active() && contact && /aquarium|planted_tank|show_tank/.test(item[0])){
+    if(active() && contact?.tip){
       const b=r2box(item), mirror=!!item[3], scale=ART.roomHeight/ART.bodyPixels;
       const hx=b.x+b.w*(mirror?1-contact.hand[0]:contact.hand[0]);
       const hy=b.y+b.h*contact.hand[1];
-      const footX=hx-(mirror?-1:1)*49*scale, footY=hy+86*scale;
+      const footX=hx-(mirror?-1:1)*(contact.tip[0]-96)*scale, footY=hy+(174-contact.tip[1])*scale;
       const dx=(footX-R2.ox)/8,dy=(footY-R2.oy)/4;
       const u=(dx+dy)/2,v=(dy-dx)/2,g=grid129();
       if(free129(g,Math.floor(u*2),Math.floor(v*2)))return[u,v];

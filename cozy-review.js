@@ -18,14 +18,19 @@
   for(const [label,value] of [['ดื่ม','drink'],['อ่าน','read'],['กิน','eat']])button(label,()=>{choice=value;if(!SIT149.on)sit();else AquaCozy.state.override=value;});
   button('ยืน / เดิน',()=>{choice=null;AquaCozy.state.override=null;end151();walk151(14,9);message='เดินออกจากเก้าอี้'});
   button('หมุนเก้าอี้',()=>{const i=R2LAY.findIndex(e=>e[0]==='armchair_sage');if(i<0)return;R2LAY[i][3]=R2LAY[i][3]?0:1;R2DIRTY=true;message='หมุนจุดสะโพกและภาพพร้อมกัน';});
-  button('ให้อาหาร',()=>{choice='feed';AquaCozy.state.override=null;end151();const target=tank150();const [u,v]=front151(target);walk151(u,v);LIFE151.act={kind:'rest',step:'go',t:T0,len:600,key:key151(R2LAY[target])};message='เดินไปตู้ปลา';});
+  button('ให้อาหาร',()=>{choice='feed';AquaCozy.state.override=null;end151();W150.on=false;W150.go=false;const target=tank150();const [u,v]=front151(target);walk151(u,v);LIFE151.act={kind:'cozy_review',step:'go',t:T0,len:600,key:key151(R2LAY[target])};message='เดินไปตู้ปลา';});
+  for(const [label,id,pose] of [['ทำอาหาร','stove','cook'],['รดน้ำ','monstera','water']])button(label,()=>{
+    const target=R2LAY.findIndex(e=>e[0]===id);if(target<0)return;
+    choice=pose;AquaCozy.state.override=null;end151();W150.on=false;W150.go=false;const [u,v]=front151(target);
+    walk151(u,v);LIFE151.act={kind:'cozy_review',step:'go',t:T0,len:600,key:key151(R2LAY[target])};message=label;
+  });
   const timer=setInterval(()=>{
     if(!VT283.ready)return;
     if(!initialized){
-      initialized=true;end151();R2LAY.splice(0,R2LAY.length,['armchair_sage',11,7,0],['side_table',14,6,0],['aquarium',7,2,0],['bookshelf_plant',2,1,0],['bed_quilt',18,2,0]);
+      initialized=true;end151();R2LAY.splice(0,R2LAY.length,['armchair_sage',11,7,0],['side_table',14,6,0],['aquarium',7,2,0],['bookshelf_plant',2,1,0],['bed_quilt',18,2,0],['stove',23,8,0],['monstera',4,8,0]);
       PC129.u=13;PC129.v=10;PC129.path=[];PC129.mv=false;LIFE151.restAt=T0+600;R2DIRTY=true;VT283.hideBar=true;vtCam283('x2');
     }
-    if(choice && (SIT149.on || choice==='feed' && !PC129.mv))AquaCozy.state.override=choice;
+    if(choice && (SIT149.on || ['feed','cook','water'].includes(choice) && !PC129.mv))AquaCozy.state.override=choice;
     const d=AquaCozy.state.diagnostic;
     panel.querySelector('#cozy-status').textContent=message+' · '+(d?`${d.name} / ${d.phase} / frame ${d.frame} · ${d.seat||'พื้น'} · ${d.mirror?'หันขวา':'หันซ้าย'}`:'กำลังโหลดภาพ');
   },150);
