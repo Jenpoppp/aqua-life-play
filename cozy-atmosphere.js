@@ -1,8 +1,8 @@
-/* Opt-in visual polish. Leaves fish simulation, health, feeding and genetics intact. */
+/* Cozy visual polish enabled on the normal play route. Leaves fish simulation, health, feeding and genetics intact. */
 (() => {
   'use strict';
   const query=new URLSearchParams(location.search);
-  if(query.get('cozy')!=='1' && !query.has('cozytest'))return;
+  if(query.get('cozy')==='0' && !query.has('cozytest'))return;
   const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
   function bodyWave(column,width,height,phase,effort=.6){
     if(!(width>0) || !Number.isFinite(phase))return 0;

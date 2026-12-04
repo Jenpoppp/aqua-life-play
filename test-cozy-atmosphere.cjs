@@ -5,8 +5,8 @@ function load(search){
   const context={URLSearchParams,location:{search},window:{},bw139:()=>7,fishT139:()=>8,homeNav:()=>[['decorate',()=>{}]],dRoom2:()=>{},scene:'home',R2:{edit:false}};
   vm.runInNewContext(fs.readFileSync('cozy-atmosphere.js','utf8'),context);return context;
 }
-const plain=load('');assert.equal(plain.bw139(),7);assert.equal(plain.window.AquaCozyMotion,undefined);
-const ctx=load('?cozy=1'),{bodyWave,turnStep}=ctx.window.AquaCozyMotion;
+const plain=load('?cozy=0');assert.equal(plain.bw139(),7);assert.equal(plain.window.AquaCozyMotion,undefined);
+const ctx=load(''),{bodyWave,turnStep}=ctx.window.AquaCozyMotion;
 for(let p=0;p<Math.PI*2;p+=.1){
   assert.equal(Math.abs(bodyWave(10,100,30,p)),0,'head stays fixed');
   assert.ok(Math.abs(bodyWave(100,100,30,p))<=30*.065,'tail remains bounded');
@@ -22,4 +22,4 @@ assert.ok(frames.some(([,width])=>width<.3),'turn visibly narrows');
 assert.equal(turnStep(state,.01,1/60)[0],-1,'near-zero velocity does not flip');
 assert.equal(ctx.homeNav().length,0,'old home banner suppressed');
 ctx.R2.edit=true;assert.equal(ctx.homeNav().length,1,'editor navigation retained');
-console.log('PASS: opt-in isolation, fixed head, bounded continuous tail, smooth turn and navigation isolation');
+console.log('PASS: default-on and explicit fallback isolation, fixed head, bounded continuous tail, smooth turn and navigation isolation');

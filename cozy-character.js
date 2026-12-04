@@ -4,7 +4,7 @@
 (() => {
   'use strict';
   const query = new URLSearchParams(location.search);
-  const enabled = query.get('cozy') === '1' || query.has('cozytest');
+  const enabled = query.get('cozy') !== '0' || query.has('cozytest');
   if(!enabled)return;
   const ART = {
     cell: 192, columns: 4, bodyPixels: 132, roomHeight: 42,

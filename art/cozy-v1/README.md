@@ -1,6 +1,6 @@
-# Cozy character art preview
+# Cozy character art — V2.86 integration
 
-This is a working, opt-in character pass rebased onto the V2.85 public build, not the completed whole-game visual overhaul. V2.85's close-up camera, contact shadows and independent `hd01` preview are retained. The production view stays unchanged unless `?cozy=1` is supplied. `?vtest=1&cozytest=1` opens the in-memory contact review scene; existing vtest mode disables saving.
+This character pass is enabled by default in V2.86, based on the V2.85 public build. It is not the completed whole-game visual overhaul. V2.85's close-up camera, contact shadows and independent `hd01` preview are retained. Use `?cozy=0` to compare the previous resident/motion art. `?vtest=1&cozytest=1` opens the in-memory contact review scene; existing vtest mode disables saving. See the root ART_DIRECTION.md and release-review.html for the visual standard and release scope.
 
 ## Included
 
@@ -13,7 +13,7 @@ This is a working, opt-in character pass rebased onto the V2.85 public build, no
 
 ## Integration
 
-Load `cozy-character.js` and `cozy-atmosphere.js` after the game's classic script. It installs only when `cozy=1` or `cozytest` is present. `cozy-review.js` creates authoring controls only with both `vtest` and `cozytest`. The main save format is not changed. No dependencies or requests to image-generation services are needed at runtime.
+Load `cozy-character.js` and `cozy-atmosphere.js` after the game's classic script. They install on the normal route unless `cozy=0` is supplied. `cozy-review.js` creates authoring controls only with both `vtest` and `cozytest`. The main save format is not changed. No dependencies or requests to image-generation services are needed at runtime.
 
 `manifest.json` contains atlas paths, frame grid, body scale, seat contacts, interaction points and animation clips. Coordinates are local art pixels or explicitly normalized furniture coordinates; they are not tile coordinates. Painter order is room/back of furniture → character → front armrest → the game's existing nearer-object occlusion. Floors, walls, furniture, character and the existing procedural light/water effects remain separate render layers.
 

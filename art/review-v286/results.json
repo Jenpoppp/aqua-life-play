@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "name": "Default route enables Cozy assets, shared art direction and V2.86",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Ground projection remains exactly 2:1",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Christmas furniture is open without preview and prices still exist",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Editor camera has unique non-overlapping control hit regions",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "count": 6
+      }
+    },
+    {
+      "name": "Clicking zoom changes camera scale",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Viewing side button mirrors camera",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Camera inverse is exact at all five zooms and both sides",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "cases": 10,
+        "fail": []
+      }
+    },
+    {
+      "name": "Every front decoration stays inside the glass at all placement extremes",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "cases": 2052,
+        "fail": []
+      }
+    },
+    {
+      "name": "Real pointer drag picks and moves a decoration in mirrored view",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Pan changes the camera without changing furniture layout or gold",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Camera controls remain within the mobile canvas",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Review mode did not write a save",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Normal production URL has new modules and no authoring panel",
+      "pass": true
+    },
+    {
+      "name": "Production load preserves existing save layout, fish IDs and gold",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors or missing assets",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}
