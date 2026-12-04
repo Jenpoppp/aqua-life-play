@@ -1,0 +1,179 @@
+{
+  "checks": [
+    {
+      "name": "Home has one HUD, five primary destinations, zero legacy UI hit regions",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Wardrobe opens exclusively with native action and Home HUD hidden",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Closing wardrobe returns to new Home HUD",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Settings handoff has one visible owner",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Aquarium route preserves selected tank and feeding controls",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Aquarium back restores new Home only",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Placed garden basin is reachable alongside indoor tanks",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Garden vessel enters the existing pond system",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Discovery book retained without its permanent old button",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Character status request opens DOM profile and consumes transient card request",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Quest hide is a UI preference and can be restored from Journal",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Navigation leaves saved layout, inventory, fish IDs, gold and quest progress unchanged",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "World zoom does not transform HUD geometry",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Escape closes panel and restores opener focus",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "HUD targets, bounds, overlap and occupied area 1280x720",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 3.05,
+        "bad": [],
+        "over": []
+      }
+    },
+    {
+      "name": "HUD targets, bounds, overlap and occupied area 844x390",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 8.53,
+        "bad": [],
+        "over": []
+      }
+    },
+    {
+      "name": "HUD targets, bounds, overlap and occupied area 390x844",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 8.53,
+        "bad": [],
+        "over": []
+      }
+    },
+    {
+      "name": "HUD targets, bounds, overlap and occupied area 320x568",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 13.35,
+        "bad": [],
+        "over": []
+      }
+    },
+    {
+      "name": "HUD targets, bounds, overlap and occupied area 768x1024",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 3.57,
+        "bad": [],
+        "over": []
+      }
+    },
+    {
+      "name": "Expanded tracker still fits the 15% HUD budget on smallest viewport",
+      "pass": true,
+      "detail": {
+        "pass": true,
+        "percent": 14.71
+      }
+    },
+    {
+      "name": "Home portrait removes rotate blocker and fills viewport with pannable world",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Portrait pointer pan reaches native camera without changing layout",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Legacy menu request maps to new Home panel",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Existing guided tutorial keeps exclusive native UI and can complete",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Tour completion returns to new Home HUD",
+      "pass": true,
+      "detail": true
+    },
+    {
+      "name": "Normal production route preserves existing save structure and progression",
+      "pass": true
+    },
+    {
+      "name": "Unavailable UI module falls back to usable native Home controls",
+      "pass": true
+    },
+    {
+      "name": "Mobile emulation retains 1:1 CSS viewport without Canvas overflow shrink",
+      "pass": true
+    },
+    {
+      "name": "Touch taps open Profile and a real touch gesture scrolls its content",
+      "pass": true
+    },
+    {
+      "name": "No runtime errors or missing assets",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}

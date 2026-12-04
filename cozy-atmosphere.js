@@ -37,7 +37,7 @@
   homeNav=function(){return scene==='home' && !R2.edit?[]:nav.apply(this,arguments);};
   dRoom2=function(){
     const result=room.apply(this,arguments);
-    if(scene!=='home'||R2.edit||photo||NOUI||modal122()||TITLE86.on)return result;
+    if(homeUiOwns287()||scene!=='home'||R2.edit||photo||NOUI||modal122()||TITLE86.on)return result;
     const actions=nav(); if(!actions.length)return result;
     const widths=actions.map(()=>156), total=widths.reduce((a,b)=>a+b,0)+(actions.length-1)*10;
     const left=640-total/2,y=638;

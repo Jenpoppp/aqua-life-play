@@ -1,0 +1,110 @@
+{
+  "states": [
+    {
+      "name": "homeMenu",
+      "scene": "home",
+      "nativeButtonCount": 0
+    },
+    {
+      "name": "wardrobe",
+      "scene": "home",
+      "nativeButtonCount": 37
+    },
+    {
+      "name": "discoveries",
+      "scene": "home",
+      "nativeButtonCount": 3
+    },
+    {
+      "name": "friends",
+      "scene": "home",
+      "nativeButtonCount": 4
+    },
+    {
+      "name": "level",
+      "scene": "home",
+      "nativeButtonCount": 2
+    },
+    {
+      "name": "houseExpansion",
+      "scene": "home",
+      "nativeButtonCount": 8
+    },
+    {
+      "name": "wallFloor",
+      "scene": "home",
+      "nativeButtonCount": 23
+    },
+    {
+      "name": "mood",
+      "scene": "home",
+      "nativeButtonCount": 8
+    },
+    {
+      "name": "characterNeeds",
+      "scene": "home",
+      "nativeButtonCount": 0
+    },
+    {
+      "name": "questWeekly",
+      "scene": "home",
+      "nativeButtonCount": 7
+    },
+    {
+      "name": "fishProfile",
+      "scene": "aq",
+      "nativeButtonCount": 27
+    },
+    {
+      "name": "eggs",
+      "scene": "aq",
+      "nativeButtonCount": 30
+    },
+    {
+      "name": "tankGenes",
+      "scene": "aq",
+      "nativeButtonCount": 42
+    },
+    {
+      "name": "fishSale",
+      "scene": "aq",
+      "nativeButtonCount": 30
+    },
+    {
+      "name": "geneticsBook",
+      "scene": "aq",
+      "nativeButtonCount": 34
+    },
+    {
+      "name": "fishContest",
+      "scene": "aq",
+      "nativeButtonCount": 30
+    },
+    {
+      "name": "guide",
+      "scene": "home",
+      "nativeButtonCount": 11
+    },
+    {
+      "name": "feedback",
+      "scene": "home",
+      "nativeButtonCount": 11
+    },
+    {
+      "name": "pond",
+      "scene": "pond",
+      "nativeButtonCount": 21
+    },
+    {
+      "name": "pondTransfer",
+      "scene": "pond",
+      "nativeButtonCount": 29
+    },
+    {
+      "name": "pondGenes",
+      "scene": "pond",
+      "nativeButtonCount": 27
+    }
+  ],
+  "errors": []
+}

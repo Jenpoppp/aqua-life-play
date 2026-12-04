@@ -1,0 +1,52 @@
+/* Home HUD uses CSS pixels. No camera transform or canvas-scaled hit targets. */
+#aqua-home-ui{--cream:#F5E8CE;--teal:#244B45;--sage:#78946C;--wood:#795A40;--gold:#D6AD61;--line:#c8b797;--panel:#fff7e7;--shadow:0 3px 0 #244b4526;font:14px/1.5 system-ui,"Tahoma",sans-serif;color:var(--teal);position:fixed;inset:0;z-index:20;pointer-events:none;isolation:isolate}
+#aqua-home-ui[hidden],#aqua-home-ui [hidden]{display:none!important}
+#aqua-home-ui *{box-sizing:border-box}
+#aqua-home-ui button{font:inherit;min-width:44px;min-height:44px;color:inherit;border:1px solid var(--line);border-radius:8px;background:var(--cream);padding:8px 12px;cursor:pointer;touch-action:manipulation;pointer-events:auto;transition:background 120ms ease,transform 90ms ease;line-height:1.5}
+#aqua-home-ui button:active{transform:translateY(1px)}
+#aqua-home-ui button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#aqua-home-ui button:disabled{opacity:.55;cursor:default}
+#aqua-home-ui canvas{width:24px;height:24px;image-rendering:pixelated;flex:none;pointer-events:none}
+#aqua-home-ui .ahu-top{position:absolute;top:max(10px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));display:flex;justify-content:space-between;gap:8px;align-items:start}
+#aqua-home-ui .ahu-chip{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--teal);border-color:var(--sage);color:var(--cream);box-shadow:var(--shadow);padding:5px 9px}
+#aqua-home-ui .ahu-world{text-align:left;min-width:135px}
+#aqua-home-ui .ahu-world small{display:block;font-size:12px;color:#e0e6c9}
+#aqua-home-ui .ahu-money-group{display:flex;gap:6px}
+#aqua-home-ui .ahu-money{max-width:160px;white-space:nowrap}
+#aqua-home-ui .ahu-money>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#aqua-home-ui .ahu-settings{padding:8px}
+#aqua-home-ui .ahu-quest{position:absolute;top:72px;left:max(12px,env(safe-area-inset-left));max-width:calc(100% - 24px);display:flex;gap:8px;align-items:center;padding:7px 10px;box-shadow:var(--shadow)}
+#aqua-home-ui .ahu-quest-text{max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+#aqua-home-ui .ahu-dock{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:7px}
+#aqua-home-ui .ahu-dock button{width:50px;height:54px;padding:4px;border-color:var(--wood);box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;position:relative}
+#aqua-home-ui .ahu-dock button[aria-pressed=true]{background:var(--teal);color:var(--cream);border-color:var(--sage)}
+#aqua-home-ui .ahu-dock .ahu-nav-label{font-size:11px;line-height:1.2;display:none}
+#aqua-home-ui .ahu-dock [aria-pressed=true] .ahu-nav-label{display:block}
+#aqua-home-ui .ahu-dock button:hover:after,#aqua-home-ui .ahu-dock button:focus-visible:after{content:attr(aria-label);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--teal);color:var(--cream);white-space:nowrap;padding:5px 9px;border-radius:6px;font-size:12px}
+#aqua-home-ui .ahu-scrim{position:absolute;inset:0;background:#244b4514;pointer-events:auto}
+#aqua-home-ui .ahu-sheet{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(72px,calc(env(safe-area-inset-top) + 58px));bottom:max(80px,calc(env(safe-area-inset-bottom) + 68px));width:min(360px,calc(100% - 24px));border:1px solid var(--line);border-radius:12px;background:var(--cream);box-shadow:0 8px 30px #244b4526;pointer-events:auto;display:flex;flex-direction:column;animation:ahu-enter 160ms ease-out;overflow:hidden}
+#aqua-home-ui .ahu-sheet header{padding:10px 12px 8px 18px;display:flex;align-items:center;gap:8px;flex:none;border-bottom:1px solid #c8b79766}
+#aqua-home-ui .ahu-sheet h2{font-size:20px;line-height:1.4;margin:0;flex:1;font-weight:600}
+#aqua-home-ui .ahu-sheet .ahu-close{padding:6px;display:grid;place-items:center;border:0;background:transparent}
+#aqua-home-ui .ahu-sheet-body{padding:12px 16px 18px;overflow:auto;overscroll-behavior:contain;display:grid;gap:8px;align-content:start}
+body.ahu-ui-open{touch-action:pan-y}
+#aqua-home-ui .ahu-sheet-body{touch-action:pan-y}
+#aqua-home-ui .ahu-row{width:100%;display:flex;gap:10px;align-items:center;text-align:left;background:var(--panel)}
+#aqua-home-ui .ahu-row .ahu-row-label{flex:1}
+#aqua-home-ui .ahu-row small{font-size:12px;color:#596d58}
+#aqua-home-ui .ahu-note{font-size:13px;color:#52674f;margin:0;padding:4px 0;overflow-wrap:anywhere}
+#aqua-home-ui .ahu-stat{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #c8b79766}
+#aqua-home-ui .ahu-profile{display:flex;align-items:center;gap:14px}
+#aqua-home-ui .ahu-portrait{width:64px;height:64px;image-rendering:pixelated;object-fit:contain}
+#aqua-home-ui .ahu-toast{position:absolute;bottom:84px;left:50%;transform:translateX(-50%);max-width:calc(100% - 32px);background:var(--teal);color:var(--cream);padding:8px 14px;border-radius:8px;text-align:center;pointer-events:none}
+@keyframes ahu-enter{from{opacity:0;translate:0 6px}to{opacity:1;translate:0 0}}
+@media(max-width:600px){#aqua-home-ui .ahu-sheet{left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));top:auto;bottom:max(80px,calc(env(safe-area-inset-bottom) + 68px));width:auto;max-height:65dvh}#aqua-home-ui .ahu-quest-text{max-width:180px}}
+@media(max-height:480px){#aqua-home-ui .ahu-top{top:max(8px,env(safe-area-inset-top))}#aqua-home-ui .ahu-quest{top:64px}#aqua-home-ui .ahu-sheet{top:60px;bottom:74px;max-height:none}#aqua-home-ui .ahu-dock{bottom:max(8px,env(safe-area-inset-bottom))}}
+@media(max-width:360px){#aqua-home-ui .ahu-world{min-width:120px;gap:4px;padding:4px 6px}#aqua-home-ui .ahu-world canvas{display:none}#aqua-home-ui .ahu-money{gap:4px;padding:5px 7px;max-width:108px}#aqua-home-ui .ahu-money-group{gap:4px}#aqua-home-ui .ahu-dock{gap:5px}#aqua-home-ui .ahu-dock button{width:46px;height:48px}#aqua-home-ui .ahu-quest-text{max-width:48px}}
+@media(prefers-reduced-motion:reduce){#aqua-home-ui *{animation:none!important;transition:none!important}}
+/* Home portrait uses a cropped world viewport; canvasPos still maps its full CSS rect.
+   Leaving Home or opening a native detail screen restores the original fit immediately. */
+body.ahu-home-portrait #rot74{display:none!important}
+/* Clip the wide Canvas before mobile layout measures overflow, avoiding viewport auto-shrink. */
+body.ahu-home-portrait{position:fixed;inset:0;width:100vw;height:100dvh;overflow:hidden;contain:layout paint}
+body.ahu-home-portrait #c{position:absolute;left:50%;top:0;transform:translateX(-50%);width:var(--ahu-world-width)!important;height:100dvh!important;max-width:none!important;flex-shrink:0}
