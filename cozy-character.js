@@ -4,7 +4,9 @@
 (() => {
   'use strict';
   const query = new URLSearchParams(location.search);
-  const enabled = query.get('cozy') !== '0' || query.has('cozytest');
+  // V2.88 integration (owner 6 Dec 2026): Character 01 is the approved HD Master; this Cozy resident (a different design) is kept for
+  // comparison and its seat / hand anchors for the directional action work: ?cozy=1 turns it on.
+  const enabled = query.get('cozy') === '1' || query.has('cozytest');
   if(!enabled)return;
   const ART = {
     cell: 192, columns: 4, bodyPixels: 132, roomHeight: 42,

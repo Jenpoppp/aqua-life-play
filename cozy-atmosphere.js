@@ -34,10 +34,10 @@
   // The regular game already has navigation at the top. Keep one quiet contextual
   // furniture action below the room instead of another bright framed banner.
   const nav=homeNav, room=dRoom2;
-  homeNav=function(){return scene==='home' && !R2.edit?[]:nav.apply(this,arguments);};
+  homeNav=function(){return scene==='home' && !R2.edit && homeUiOwns287()?[]:nav.apply(this,arguments);};/* V2.88: without the DOM Home UI the V2.86 HUD (wooden dock / classic bar) keeps the source's own home buttons */
   dRoom2=function(){
     const result=room.apply(this,arguments);
-    if(homeUiOwns287()||scene!=='home'||R2.edit||photo||NOUI||modal122()||TITLE86.on)return result;
+    if(true/* V2.88: the fallback is the V2.86 HUD, so these wide buttons are not drawn */||homeUiOwns287()||scene!=='home'||R2.edit||photo||NOUI||modal122()||TITLE86.on)return result;
     const actions=nav(); if(!actions.length)return result;
     const widths=actions.map(()=>156), total=widths.reduce((a,b)=>a+b,0)+(actions.length-1)*10;
     const left=640-total/2,y=638;
@@ -52,6 +52,6 @@
     x.restore();return result;
   };
   // Authoring controls belong to the dedicated review route, not the game preview.
-  if(typeof VT283!=='undefined' && !query.has('cozytest'))VT283.hideBar=true;
+  if(typeof VT283!=='undefined' && !query.has('cozytest') && !(query.has('vtest')&&!query.has('homeqa')))VT283.hideBar=true;/* V2.88: ?vtest alone is the V2.83 test-scene route with its bar; ?homeqa keeps Codex's Home QA clean */
   window.AquaCozyMotion={bodyWave,turnStep};
 })();
